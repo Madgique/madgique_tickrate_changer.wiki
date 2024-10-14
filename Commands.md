@@ -1,4 +1,4 @@
-# TickrateChanger Command Reference
+# Tickrate Changer Rezurrection Command Reference
 
 ## Basics
 
