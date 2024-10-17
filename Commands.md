@@ -5,7 +5,7 @@
 - `/tickrate [ticks per second]`  
   Changes the server & client tickrate.
 
-- `/tickrate [ticks per second] server`  
+<!-- - `/tickrate [ticks per second] server`  
   Changes the server tickrate.
 
 - `/tickrate [ticks per second] client`  
@@ -13,6 +13,7 @@
 
 - `/tickrate [ticks per second] [player name]`  
   Changes the specified player's tickrate.
+-->
 
 ## Management/Mapping (Command block, ComputerCraft, etc.)
 
