@@ -1,4 +1,4 @@
-# Tickrate Changer Rezurrection Command Reference
+# Madgique's Tickrate Changer Command Reference
 
 ## Basics
 
