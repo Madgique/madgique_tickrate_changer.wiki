@@ -1,1 +1,1 @@
-Welcome to the tickrate_changer_rezurrection wiki!
+[Commands](https://github.com/Madgique/madgique_tickrate_changer/wiki/Commands)
