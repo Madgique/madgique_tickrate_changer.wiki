@@ -45,9 +45,18 @@ All commands can be used with these alternative names:
 - `/trc`  
 - `/settickrate`
 
-## Examples
+<details>
+<summary>## Examples</summary>
 
-/tickrate 10 /tickrate 40 server /tickrate 20 client /tickrate 15 Steve /tickrate setdefault 20 /tickrate setdefault 30 --dontsave /trc 5
+- `/tickrate 10`
+- `/tickrate 40 server`
+- `/tickrate 20 client`
+- `/tickrate 15 Steve`
+- `/tickrate setdefault 20`
+- `/tickrate setdefault 30 --dontsave`
+- `/trc 5`
+
+</details>
 
 ## Permission Level
 
